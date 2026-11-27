@@ -1,0 +1,8 @@
+{
+  "name": "zero-character",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "^24.12.0 || ^26.0.0" },
+  "scripts": { "probe": "node scripts/probe.ts", "test": "node --test scripts/probe.test.ts" }
+}
